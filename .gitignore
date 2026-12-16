@@ -1,0 +1,12 @@
+__pycache__/
+.ruff_cache/
+.venv/
+*.sqlite*
+*.db
+*.sock
+*.lock
+*.log
+*.jsonl
+.env*
+server.node
+node_modules/
